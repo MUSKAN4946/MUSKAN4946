@@ -4,8 +4,6 @@
 <h3 align="center">An aspiring Python full-stack developer from India</h3>
 <img align="right" alt="Coding" width="400" src="https://img.magnific.com/free-photo/celebration-labour-day-with-3d-cartoon-portrait-working-woman_23-2151306555.jpg?semt=ais_hybrid&w=740&q=80">
 
-- 🔭 I’m currently working on [Placement Portal](https://github.com/MUSKAN4946/AI-Placement-Portal)
-
 - 📫 How to reach me **muskanverma.7676@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
